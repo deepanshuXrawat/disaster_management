@@ -1,0 +1,14 @@
+[
+    {
+        "id": "DIS-F26FAD2C",
+        "location": "delhi",
+        "location_code": "DLH",
+        "contact": "8766567656",
+        "population": 10000,
+        "severity": "HIGH",
+        "disaster_type": "Earthquake",
+        "status": "Resolved",
+        "created_at": "2026-12-10T08:40:10.963083+00:00",
+        "allocations": {}
+    }
+]

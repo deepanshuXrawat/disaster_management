@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Food",
+        "available": 1000,
+        "allocated": 0
+    },
+    {
+        "name": "Water",
+        "available": 2000,
+        "allocated": 0
+    },
+    {
+        "name": "Medicine",
+        "available": 500,
+        "allocated": 0
+    }
+]

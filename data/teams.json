@@ -1,0 +1,20 @@
+[
+    {
+        "id": "TEAM-001",
+        "name": "Rescue Team Alpha",
+        "location": "North Zone",
+        "status": "Available"
+    },
+    {
+        "id": "TEAM-002",
+        "name": "Medical Team Beta",
+        "location": "Central Zone",
+        "status": "Available"
+    },
+    {
+        "id": "TEAM-305719",
+        "name": "deeps",
+        "location": "delhi",
+        "status": "Available"
+    }
+]
